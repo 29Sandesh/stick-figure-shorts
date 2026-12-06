@@ -1,4 +1,4 @@
-# Visual grammar
+﻿# Visual grammar
 
 The default canvas is **16:9**: a 2560×1440 world rendered at `--scale=0.75` (1920×1080). All numbers below are in those world units at `Figure` scale 1. Everything is SVG drawn in `Film.tsx` with the parts in `kit.tsx`. 9:16 notes are in §9.
 

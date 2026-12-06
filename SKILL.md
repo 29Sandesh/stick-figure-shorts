@@ -1,11 +1,11 @@
----
+﻿---
 name: stick-figure-shorts
 description: Makes original stick-figure story films (20–60 s, 16:9 for a YouTube channel by default, 9:16 on request) drawn entirely in code, with SVG and React in Remotion, voiced with ElevenLabs and timed word by word. The look is white round-head characters with ink outlines and stick limbs on moody one-light sets. Every idea is acted out by the characters and props; the only text is plain subtitles (no fact cards, no typography). Use whenever the user wants a stick-figure, stickman or "white head" cartoon story video, a faceless story or explainer video, a "you" second-person dilemma story, an animated fact story for a faceless YouTube or Instagram page, or asks to make "videos like this" from a stick-figure reference. Also use to plan a series for such a channel, or to fix the timing, subtitles or look of a film made with this skill.
 ---
 
 # Stick-figure shorts
 
-One skill, one pipeline: **story → voice → word timings → shots in code → sound design → render → QA**. Nothing is AI-generated except the audio (voice, and optionally the music and SFX library). Every character, set and prop is SVG drawn by Claude, so the result is original, consistent and cheap to repeat daily.
+One skill, one pipeline: **story → voice → word timings → shots in code → sound design → render → QA**. Nothing is AI-generated except the audio (voice, and optionally the music and SFX library). Every character, set and prop is SVG drawn by Antigravity, so the result is original, consistent and cheap to repeat daily.
 
 Worked example: **"Three Doors"** (16:9, 33.6 s, the Monty Hall problem acted out with glowing orbs), whose source is `assets/template/`. Copying it and changing the story is the fastest start. Second example: **"The Lost Phone"** (`assets/examples/lost-phone-16x9/`), a 59 s thriller with two motion styles, frames-only and full animation.
 

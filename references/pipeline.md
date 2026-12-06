@@ -1,8 +1,8 @@
-# Pipeline: every command
+﻿# Pipeline: every command
 
 ## Contents
 1. File layout
-2. Voice route A: the ElevenLabs connector in Claude
+2. Voice route A: the ElevenLabs connector in Antigravity
 3. Voice route B: the ElevenLabs API (`tts.py`)
 4. Word timings and cues
 5. Build, preview, QA, render
@@ -20,7 +20,7 @@
 ```
 `<project>` can be any folder next to the engine (the NeuralTechAI studio uses `projects/<slug>/`).
 
-## 2. Voice route A: the ElevenLabs connector in Claude
+## 2. Voice route A: the ElevenLabs connector in Antigravity
 1. `creative_list_voices` with `search: "narrator storytelling"`, `languages: ["en"]`, `use_cases: ["narrative_story"]` (add `gender` or `accent` if the brief says so). Pick a clear, natural narrator. The Wallet used **Tyler – Natural American Narrator** (`xS4rWdm7XjmSzwmzOl3j`).
 2. `creative_generate_speech` with `model_id: "eleven_v4"`, `generations_count: 2`, the script as `prompt` (tags in square brackets). It returns a `flow_id` and generation ids. About 424 credits per 26 s take for The Wallet.
 3. `creative_get_generations` with the flow id and both generation ids → `full_res_url` for each completed take. Download straight away (the signed link expires in 2 hours):
@@ -67,7 +67,7 @@ bash scripts/render.sh <engine> <slug> <project>/out/<slug>_v1.mp4
 | Fonts fall back to serif/sans | `@remotion/google-fonts` loads at render time; the machine needs internet on the first render. |
 
 ## 7. NeuralTechAI studio notes (Deenu's machine)
-- Engine: `Claude Code Projects/neuraltechai-motion-graphics/engine/`; project folders in `projects/<slug>/`.
-- The studio venv already has faster-whisper: `~/.neuraltech-motion-graphics/venv/bin/python ~/.claude/skills/neuraltech-ai-motion-graphics/scripts/transcribe.py …`.
+- Engine: `Google Antigravity Projects/neuraltechai-motion-graphics/engine/`; project folders in `projects/<slug>/`.
+- The studio venv already has faster-whisper: `~/.neuraltech-motion-graphics/venv/bin/python ~/.gemini/config/skills/neuraltech-ai-motion-graphics/scripts/transcribe.py …`.
 - `new_project.sh` in the motion-graphics skill also registers projects in the main index; this skill's `new_film.sh` deliberately doesn't (render via `entry.tsx` only).
 - Finished films are copied to `neuraltech.ai/carousel_engine/films/<slug>/` with `BRIEF.md` and `source/`.

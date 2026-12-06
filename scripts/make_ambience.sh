@@ -1,4 +1,4 @@
-#!/bin/bash
+﻿#!/bin/bash
 # Synthesise the three 40 s ambience beds the films use (free, no API): city night hum, space capsule hum, quiet room tone.
 # usage: make_ambience.sh <library-dir>      (e.g. public/projects/stick-sound-library)
 set -e

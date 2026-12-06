@@ -1,4 +1,4 @@
-# Sound design
+﻿# Sound design
 
 The film is finished inside Remotion: `<Soundtrack>` in `kit.tsx` plays the narration, a music bed, an ambience bed and every SFX on its frame, so the render comes out mixed. `render.sh` then normalises the whole mix to −16 LUFS.
 

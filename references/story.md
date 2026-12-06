@@ -1,4 +1,4 @@
-# Story reference
+﻿# Story reference
 
 ## Contents
 1. Why the format works

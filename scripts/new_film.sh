@@ -1,4 +1,4 @@
-#!/bin/bash
+﻿#!/bin/bash
 # Scaffold a new stick-figure film from the template (Three Doors, 16:9).
 # usage: new_film.sh <slug> [remotion-engine-dir]
 #   With an engine dir (a Remotion project with node_modules/remotion): copies the template to <engine>/src/projects/<slug>/.

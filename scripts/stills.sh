@@ -1,4 +1,4 @@
-#!/bin/bash
+﻿#!/bin/bash
 # QA: render frames of a film through its own entry.tsx and tile them into one contact sheet.
 # usage: stills.sh <engine-dir> <slug> <out-dir> <frame> [frame...]
 set -e

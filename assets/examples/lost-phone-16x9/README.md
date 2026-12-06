@@ -1,4 +1,4 @@
-# The Lost Phone (16:9, 58.7 s)
+﻿# The Lost Phone (16:9, 58.7 s)
 An original second-person thriller: at 2 a.m. you find a buzzing phone whose wallpaper is a photo of you. It ends on "Go home or call the police?"
 - One `Film.tsx` with a `motion` prop gives two cuts of the same story and soundtrack (`index.tsx` registers both):
   - **frames-only** (`stick-lostphone-PICTURE`): held tableaux, a handheld camera, push-ins, impact shakes, a 2-frame black dip before the reveal, camera flashes on the photos;

@@ -1,4 +1,4 @@
-#!/bin/bash
+﻿#!/bin/bash
 # Render the finished film (the composition carries the whole mix: narration, music, ambience, SFX via <Soundtrack>),
 # bring the mix to -16 LUFS (measured gain + limiter at -1.5 dBTP), and write a contact sheet.
 # usage: render.sh <engine-dir> <slug> <out.mp4> [extra remotion args, e.g. --scale=0.75 for a 16:9 film]
