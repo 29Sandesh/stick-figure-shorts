@@ -29,3 +29,6 @@ Open Google Antigravity in an empty folder and say:
 Check ElevenLabs' plan terms before monetising (the free plan has no commercial licence) and Remotion's licence (free for individuals and companies of up to 3 people). See [SETUP.md](SETUP.md).
 
 Made by [@neuraltech.ai](https://www.instagram.com/neuraltech.ai).
+
+## Credits
+Adapted and converted for **Google Antigravity** from the original repository: [https://github.com/deenukhan/stick-figure-shorts](https://github.com/deenukhan/stick-figure-shorts).
