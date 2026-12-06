@@ -1,4 +1,4 @@
-﻿# stick-figure-shorts
+﻿# Stick Figure Shorts — Viral Stickman Video Free Skill
 
 A Google Antigravity skill that makes **stick-figure story videos** (20–60 s, 16:9 for YouTube by default, 9:16 on request). Antigravity writes the story, ElevenLabs voices it, and Antigravity draws every frame in code with [Remotion](https://www.remotion.dev): white round-head characters with stick limbs on moody one-light sets, plus music and sound effects. Every idea is **acted out by the characters**, so there are no fact cards or typography, only plain subtitles. No AI image or video generator is involved.
 
