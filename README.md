@@ -1,6 +1,16 @@
 ﻿# Stick Figure Shorts — Viral Stickman Video Free Skill
 
-A Google Antigravity skill that makes **stick-figure story videos** (20–60 s, 16:9 for YouTube by default, 9:16 on request). Antigravity writes the story, ElevenLabs voices it, and Antigravity draws every frame in code with [Remotion](https://www.remotion.dev): white round-head characters with stick limbs on moody one-light sets, plus music and sound effects. Every idea is **acted out by the characters**, so there are no fact cards or typography, only plain subtitles. No AI image or video generator is involved.
+A Google Antigravity skill that makes **stick-figure story videos** (20–60 s, 16:9 for YouTube by default, 9:16 on request). Antigravity writes the story, voices it, and draws every frame in code with [Remotion](https://www.remotion.dev): white round-head characters with stick limbs on moody one-light sets, plus music and sound effects. Every idea is **acted out by the characters**, so there are no fact cards or typography, only plain subtitles. No AI image or video generator is involved.
+
+## 🎬 60-Second Demo Film ("The Lost Phone")
+
+Watch the full **60-second stick-figure thriller** (`assets/examples/lost-phone-16x9`), rendered directly in Remotion with rain, lighting, narration, thriller score, SFX, and plain subtitles:
+
+<p align="center">
+  <a href="docs/demo/lost-phone-60s.mp4"><img src="docs/demo/lost-phone-preview.gif" alt="Preview of The Lost Phone 60s stick-figure thriller (click to watch with sound)" width="540"></a>
+</p>
+
+**[▶ Watch the full 60s Film with sound (lost-phone-60s.mp4)](docs/demo/lost-phone-60s.mp4)**
 
 ![Three Doors: one frame every 1.5 s](assets/preview/three_doors_sheet.jpg)
 
